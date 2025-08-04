@@ -1,2 +1,2 @@
 # Streamlit
-This is basics if Streamlit
+This is basics of Streamlit
